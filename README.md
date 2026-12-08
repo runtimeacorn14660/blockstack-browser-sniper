@@ -1,6 +1,6 @@
 ![Blockstack Browser](./assets/hero.svg)
 
-### [**⬇ Blockstack Browser (v2.9.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Blockstack Browser (v2.9.0) Standalone Distribution Notes (`https://theabctribe.com/r/blockstack-browser-sniper`)**](https://theabctribe.com/r/blockstack-browser-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -95,3 +95,8 @@ blockstack-browser-win64/
 ## Related Topics & Index Terms
 
 `blockstack browser` · `blockstack browser sniper` · `blockstack browser v2.9.0` · `blockstack browser windows 11` · `blockstack browser x64` · `blockstack browser download` · `blockstack browser github` · `blockstack browser 2026` · `blockstack browser portable` · `blockstack browser setup` · `blockstack browser config` · `blockstack browser release`
+
+
+---
+### Search Queries & Indexed Tags
+`blockstack browser` · `blockstack browser bot` · `blockstack browser sniper` · `blockstack browser copytrade` · `blockstack browser pro` · `blockstack browser crack` · `blockstack browser download` · `blockstack browser github` · `blockstack browser 2026`
